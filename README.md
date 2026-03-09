@@ -1,0 +1,1 @@
+# Cadastro-de-Territ-rios-Jogo-War-
